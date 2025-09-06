@@ -1,6 +1,5 @@
 <h1 align="center">Hi 👋, I'm Harsh Panwar</h1>
 <h3 align="center">A passionate Web Developer & Java/DSA Enthusiast</h3>
----
 
 ## 🙋‍♂️ About Me
 
